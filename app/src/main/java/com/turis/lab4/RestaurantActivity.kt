@@ -29,6 +29,7 @@ import java.time.Year
 import java.time.format.TextStyle
 import java.util.Locale
 
+//lab5
 class RestaurantActivity : ComponentActivity() {
 
     private val userFullName = "Axel Cruz"
